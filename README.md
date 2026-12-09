@@ -1,20 +1,26 @@
-# OfflinePDF — 100% Oflayn PDF va Rasm Muharriri
+# OfflinePDF — 100% Offline PDF & Image Toolkit
 
-Windows uchun yaratilgan, internetsiz (100% oflayn) ishlaydigan yengil va sodda PDF vositalar to‘plami.
+A lightweight, fast, and completely offline desktop PDF utility for Windows. Process your images and PDF documents locally without uploading sensitive files to any external server.
 
-## Imkoniyatlari
-- **Images to PDF:** JPG, PNG, WebP, BMP, TIFF rasmlarni bitta yoki alohida PDF faylga aylantirish (A4, Portrait/Landscape, Margin sozlamalari bilan).
-- **PDF to Images:** PDF sahifalarini yuqori sifatli rasmlarga ajratish.
-- **Merge & Split PDF:** PDF fayllarni birlashtirish yoki kerakli sahifalarni kesib olish.
-- **Rotate & Organize:** Sahifalarni aylantirish, o‘rnini almashtirish va o‘chirish.
-- **Compress PDF:** PDF fayl hajmini kichraytirish.
-- **Protect / Unlock:** PDF faylga parol qo‘yish yoki paroldan ochish.
+## Features
+- **Images to PDF:** Convert JPG, PNG, WebP, BMP, and TIFF images into a single or separate PDF files with customizable page orientation (Portrait/Landscape), page size (A4, Letter, Fit to Image), and margins.
+- **PDF to Images:** Extract PDF pages into high-quality PNG or JPG images.
+- **Merge PDF:** Combine multiple PDF documents into one.
+- **Split PDF:** Extract specific page ranges or split every page into individual PDFs.
+- **Rotate & Organize:** Visually reorder, rotate (90°/180°), or delete individual pages.
+- **Compress PDF:** Reduce PDF file size locally with adjustable quality levels.
+- **Protect / Unlock PDF:** Add password encryption or remove passwords from PDF files.
 
-## Yuklab olish (Windows)
-Python o‘rnatmasdan to‘g‘ridan-to‘g‘ri ishlatish uchun o‘ng tomondagi **[Releases](../../releases)** bo‘limidan `OfflinePDF.exe` faylini yuklab oling.
+## Download (Windows)
+No Python installation required. Go to the **[Releases](../../releases)** section on the right and download the standalone `OfflinePDF.exe` executable.
 
-## Manba kodidan `.exe` yasash
+## Build from Source
+If you want to run or compile the application from source:
+
 ```bash
 pip install -r requirements.txt
 pyinstaller --noconsole --onefile --name "OfflinePDF" app.py
 ```
+
+## Privacy & Security
+100% client-side local processing. Zero internet connection required, zero telemetry, and zero cloud uploads.
