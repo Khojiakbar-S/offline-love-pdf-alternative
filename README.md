@@ -41,4 +41,4 @@ pyinstaller --noconsole --onedir --icon=icon.ico --add-data "icon.ico;." --name 
 
 * **Community Edition:** **$0.00** (Free forever, open-source under MIT License)
 * **Enterprise Billionaire Edition:** **$999.99** *(100% identical to the free version — exclusively for people who have too much money and don't know where to spend it 😎)*
-Want to buy the Billionaire Edition, support the project, or suggest a feature? Contact me on Telegram: **[@sizning_username](https://t.me/Saloxiddinov_Xojiakbar)**
+Want to buy the Billionaire Edition, support the project, or suggest a feature? Contact me on Telegram: **[@Saloxiddinov_Xojiakbar](https://t.me/Saloxiddinov_Xojiakbar)**
