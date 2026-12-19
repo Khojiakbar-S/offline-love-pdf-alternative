@@ -1,4 +1,7 @@
-pyside6
-pymupdf
-pillow
-pyinstaller
+PyMuPDF
+Pillow
+PySide6
+python-docx
+openpyxl
+python-pptx
+pywin32; sys_platform == 'win32'
